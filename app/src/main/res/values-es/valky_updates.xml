@@ -5,7 +5,9 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
-    <string name="v131_today">ValkyOS 1.1 · En esta actualización</string>
+    <string name="v132_today">ValkyOS 1.2 · En esta actualización</string>
+    <string name="v132_notes">Corregimos un fallo que podía permitir que una aplicación superpuesta te engañara para que tocaras un botón de otra aplicación (CVE-2026-59054).</string>
+    <string name="v131_today">ValkyOS 1.1 · Avisos y actualizaciones</string>
     <string name="v131_notes">• Elige entre Tarjeta, Compacto y Valky Island para los avisos emergentes.\n• Ajusta la duración y oculta los avisos en pantalla completa. En los estilos personalizados puedes cambiar el color y la opacidad.\n• Prueba los estilos en Valky Atelier antes de recibir un aviso.\n• Consulta los datos del sistema y las novedades sin conexión.</string>
     <string name="v131_previous">Escritura y sonido · 26 de diciembre de 2026</string>
     <string name="v131_previous_notes">• Activa por separado el deslizamiento del cursor, el parpadeo suave y la aparición gradual de letras.\n• Añade Modo de sonido a los ajustes rápidos para alternar entre sonido, vibración y silencio.\n• Desactiva la vibración de los botones de volumen sin cambiar la respuesta táctil del panel.</string>
