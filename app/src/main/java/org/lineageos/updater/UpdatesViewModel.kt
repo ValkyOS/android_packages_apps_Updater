@@ -81,6 +81,8 @@ class UpdatesViewModel(
     }
 
     fun fetchUpdates() {
+        if (org.lineageos.updater.deviceinfo.DeviceInfoUtils.updaterUri.isBlank() &&
+            updaterApplication.getString(R.string.updater_server_url).isBlank()) return
         if (_uiState.value.isCheckingForUpdates) return
 
         viewModelScope.launch {

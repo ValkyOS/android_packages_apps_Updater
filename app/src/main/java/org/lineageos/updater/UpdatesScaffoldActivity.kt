@@ -315,7 +315,7 @@ private fun UpdatesActionPane(
             uiState = updatesCheckUiState,
             onCheckClick = onRefreshClick,
         )
-        UpdateList(
+        if (updateItems.isNotEmpty()) UpdateList(
             items = updateItems,
             isUpdatesCheckStatusVisible = updatesCheckUiState.isStatusVisible,
             onAction = { action, downloadId ->
@@ -325,6 +325,11 @@ private fun UpdatesActionPane(
                 onControllerStateChanged()
             },
         )
+        if ((context.resources.configuration.uiMode and
+                android.content.res.Configuration.UI_MODE_TYPE_MASK) !=
+                android.content.res.Configuration.UI_MODE_TYPE_TELEVISION) {
+            org.lineageos.updater.deviceinfo.actions.DeviceInfoActionButtons()
+        }
         UpdatesFooter(
             onLocalUpdateClick = onLocalUpdateClick,
             onPreferencesClick = onPreferencesClick,

@@ -1,0 +1,14 @@
+<resources>
+    <string name="v131_installed">Installed version</string>
+    <string name="v131_info">System information</string>
+    <string name="v131_os">Operating system</string>
+    <string name="v131_date">Build date</string>
+    <string name="v131_patch">Security patch</string>
+    <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v131_today">ValkyOS 1.1 · In this update</string>
+    <string name="v131_notes">• Choose Card, Compact or Valky Island for pop-up notifications.\n• Adjust the duration or hide pop-ups in full screen. Customize color and opacity in the new styles.\n• Preview styles in Valky Atelier before a notification arrives.\n• View system details and recent changes offline.</string>
+    <string name="v131_previous">Typing and sound · December 26, 2026</string>
+    <string name="v131_previous_notes">• Enable smooth cursor movement, soft blinking and letter fade independently.\n• Add Sound mode to Quick Settings to switch between sound, vibration and silence.\n• Turn off volume button vibration while keeping slider feedback.</string>
+    <string name="v131_connectivity">Connectivity · December 26, 2026</string>
+    <string name="v131_connectivity_notes">• Fixed two Bluetooth LE issues with reading data and splitting large transfers.\n• Wi-Fi Direct and Wi-Fi Aware now check permissions in the profile running the app.</string>
+</resources>

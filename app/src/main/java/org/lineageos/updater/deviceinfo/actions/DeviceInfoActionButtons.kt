@@ -1,84 +1,77 @@
-/*
- * SPDX-FileCopyrightText: The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
+// SPDX-License-Identifier: Apache-2.0
 package org.lineageos.updater.deviceinfo.actions
 
 import android.content.Intent
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.runtime.Composable
+import android.widget.Toast
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.KeyboardArrowRight
+import androidx.compose.material.icons.outlined.Feedback
+import androidx.compose.material.icons.outlined.FactCheck
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
-import com.android.settingslib.spa.debug.UiModePreviews
-import com.android.settingslib.spa.framework.theme.SettingsDimension
-import com.android.settingslib.spa.framework.theme.SettingsShape.CornerExtraLarge1
-import com.android.settingslib.spa.framework.theme.SettingsShape.CornerExtraSmall2
-import com.android.settingslib.spa.framework.theme.SettingsSpace.small1
-import com.android.settingslib.spa.framework.theme.SettingsTheme
 import org.lineageos.updater.R
-import org.lineageos.updater.deviceinfo.DeviceInfoUtils
+import org.lineageos.updater.deviceinfo.valkyAccent
 
 @Composable
 fun DeviceInfoActionButtons(modifier: Modifier = Modifier) {
     val context = LocalContext.current
-
-    Row(
-        modifier = modifier
-            .fillMaxWidth()
-            .clip(
-                CornerExtraLarge1.copy(
-                    topStart = CornerExtraSmall2.topStart,
-                    topEnd = CornerExtraSmall2.topEnd,
-                )
-            )
-            .background(MaterialTheme.colorScheme.surfaceBright)
-            .padding(SettingsDimension.itemPaddingAround),
-        horizontalArrangement = Arrangement.spacedBy(small1),
-    ) {
-        val buttonColors = ButtonDefaults.textButtonColors(
-            contentColor = MaterialTheme.colorScheme.onSurface,
+    var showChanges by rememberSaveable { mutableStateOf(false) }
+    Column(modifier.fillMaxWidth().padding(horizontal = 20.dp)) {
+        Link(Icons.Outlined.FactCheck, R.string.show_changelog) { showChanges = true }
+        Link(Icons.Outlined.Feedback, R.string.report_issues) {
+            val url = context.getString(R.string.report_issue_url).trimEnd('/') + "/new"
+            try {
+                context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri()))
+            } catch (_: android.content.ActivityNotFoundException) {
+                Toast.makeText(context, url, Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+    if (showChanges) {
+        AlertDialog(
+            onDismissRequest = { showChanges = false },
+            title = { Text(stringResource(R.string.show_changelog)) },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    for ((heading, notes) in listOf(
+                        R.string.v131_today to R.string.v131_notes,
+                        R.string.v131_previous to R.string.v131_previous_notes,
+                        R.string.v131_connectivity to R.string.v131_connectivity_notes,
+                    )) {
+                        Text(stringResource(heading), fontWeight = FontWeight.Bold, color = valkyAccent())
+                        Text(stringResource(notes), Modifier.padding(top = 6.dp, bottom = 18.dp))
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { showChanges = false }) { Text(stringResource(android.R.string.ok)) }
+            },
         )
-        TextButton(
-            onClick = {
-                val url = context.getString(R.string.menu_changelog_url, DeviceInfoUtils.device)
-                val intent = Intent(Intent.ACTION_VIEW, url.toUri())
-                context.startActivity(intent)
-            },
-            colors = buttonColors,
-        ) {
-            Text(text = stringResource(R.string.show_changelog))
-        }
-        TextButton(
-            onClick = {
-                val url = context.getString(R.string.report_issue_url)
-                val intent = Intent(Intent.ACTION_VIEW, url.toUri())
-                context.startActivity(intent)
-            },
-            colors = buttonColors,
-        ) {
-            Text(text = stringResource(R.string.report_issues))
-        }
     }
 }
 
-@UiModePreviews
 @Composable
-private fun DeviceInfoActionButtonsPreview() {
-    SettingsTheme {
-        DeviceInfoActionButtons(
-            modifier = Modifier.padding(SettingsDimension.itemPadding),
-        )
+private fun Link(icon: ImageVector, label: Int, click: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = click)
+        .heightIn(min = 50.dp).padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+        Icon(icon, null, Modifier.size(18.dp), tint = valkyAccent())
+        Text(stringResource(label), Modifier.weight(1f).padding(horizontal = 12.dp),
+            fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+        Icon(Icons.AutoMirrored.Outlined.KeyboardArrowRight, null, Modifier.size(17.dp),
+            tint = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }

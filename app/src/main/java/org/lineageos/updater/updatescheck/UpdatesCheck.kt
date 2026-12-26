@@ -5,6 +5,17 @@
 
 package org.lineageos.updater.updatescheck
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Refresh
+import androidx.compose.material3.Icon
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import org.lineageos.updater.deviceinfo.DeviceInfoUtils
+
 import android.content.Context
 import android.os.SystemClock
 import android.text.format.DateFormat
@@ -80,6 +91,15 @@ fun UpdatesCheck(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
+    if (DeviceInfoUtils.updaterUri.isBlank() && context.getString(R.string.updater_server_url).isBlank()) {
+        var explain by remember { mutableStateOf(false) }
+        Column(modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp)) {
+            CheckForUpdatesButton(onClick = { explain = !explain })
+            if (explain) Text(stringResource(R.string.v131_local),
+                Modifier.padding(vertical = 10.dp), color = MaterialTheme.colorScheme.onSurface)
+        }
+        return
+    }
     val lastCheckedText = remember(model.lastCheckedTimestamp) {
         formatLastCheckedText(context, model.lastCheckedTimestamp)
     }
@@ -133,12 +153,15 @@ private fun CheckForUpdatesButton(
 ) {
     FilledTonalButton(
         onClick = onClick,
-        modifier = modifier.fillMaxWidth(),
+        modifier = modifier.fillMaxWidth().heightIn(min = 52.dp),
+        shape = RoundedCornerShape(18.dp),
         colors = ButtonDefaults.filledTonalButtonColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+            containerColor = Color(0xFFBDABFF), contentColor = Color(0xFF201943),
         ),
     ) {
-        Text(text = stringResource(R.string.check_for_updates))
+        Icon(Icons.Outlined.Refresh, null, Modifier.size(18.dp))
+        Spacer(Modifier.width(8.dp))
+        Text(text = stringResource(R.string.check_for_updates), fontWeight = FontWeight.Bold)
     }
 }
 
