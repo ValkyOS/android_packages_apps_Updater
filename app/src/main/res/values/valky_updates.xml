@@ -5,7 +5,11 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
-    <string name="v132_today">ValkyOS 1.2 · In this update</string>
+    <string name="v134_today">ValkyOS 1.2 · OTA updates</string>
+    <string name="v134_notes">• Check for and download ValkyOS updates on your phone. Local installation remains available.\n• Valky Atelier now plays a screen-on or screen-off preview when you select an effect.</string>
+    <string name="v133_today">ValkyOS 1.2 · In this update</string>
+    <string name="v133_notes">• MediaProvider prevents apps without permission from inferring private manufacturer metadata attached to photos and videos (CVE-2026-59061).\n• We fixed a libpng issue that could cause an app to crash when processing certain PNG images (CVE-2026-46675).\n• Choose from eight Prism brightness styles, show the percentage and link the design to the volume slider.\n• Adjust the width and glow of Valky Bar. Edge lighting now fades inward.\n• Preview screen-on and screen-off transitions on a miniature lock screen.</string>
+    <string name="v132_today">ValkyOS 1.2 · Protection against misleading taps</string>
     <string name="v132_notes">Fixed an issue that could let an app use an overlay to trick you into tapping a button in another app (CVE-2026-59054).</string>
     <string name="v131_today">ValkyOS 1.1 · Notifications and updates</string>
     <string name="v131_notes">• Choose Card, Compact or Valky Island for pop-up notifications.\n• Adjust the duration or hide pop-ups in full screen. Customize color and opacity in the new styles.\n• Preview styles in Valky Atelier before a notification arrives.\n• View system details and recent changes offline.</string>

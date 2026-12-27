@@ -5,7 +5,11 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
-    <string name="v132_today">ValkyOS 1.2 · En esta actualización</string>
+    <string name="v134_today">ValkyOS 1.2 · Actualizaciones OTA</string>
+    <string name="v134_notes">• Busca y descarga actualizaciones de ValkyOS desde el teléfono. La instalación local sigue disponible.\n• Las vistas previas de encendido y apagado se reproducen al elegir un efecto en Valky Atelier.</string>
+    <string name="v133_today">ValkyOS 1.2 · En esta actualización</string>
+    <string name="v133_notes">• MediaProvider impide que las aplicaciones sin permiso deduzcan datos privados del fabricante asociados a fotos y videos (CVE-2026-59061).\n• Corregimos un fallo de libpng que podía cerrar una aplicación al procesar ciertas imágenes PNG (CVE-2026-46675).\n• Elige entre ocho estilos Prism para el brillo, muestra el porcentaje y vincula el diseño con el volumen.\n• Ajusta el ancho y el resplandor de Valky Bar. La iluminación de bordes ahora se difumina hacia el interior.\n• Prueba las transiciones de encendido y apagado sobre una miniatura de tu pantalla de bloqueo.</string>
+    <string name="v132_today">ValkyOS 1.2 · Protección contra pulsaciones engañosas</string>
     <string name="v132_notes">Corregimos un fallo que podía permitir que una aplicación superpuesta te engañara para que tocaras un botón de otra aplicación (CVE-2026-59054).</string>
     <string name="v131_today">ValkyOS 1.1 · Avisos y actualizaciones</string>
     <string name="v131_notes">• Elige entre Tarjeta, Compacto y Valky Island para los avisos emergentes.\n• Ajusta la duración y oculta los avisos en pantalla completa. En los estilos personalizados puedes cambiar el color y la opacidad.\n• Prueba los estilos en Valky Atelier antes de recibir un aviso.\n• Consulta los datos del sistema y las novedades sin conexión.</string>
