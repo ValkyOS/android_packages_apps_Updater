@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v135_today">ValkyOS 1.2 · Valky Atelier y gestos</string>
+    <string name="v135_notes">• Personaliza la forma, el color y las columnas de los ajustes rápidos, la opacidad del panel y la vibración de los botones.\n• Elige un diseño para el reproductor y la batería horizontal. Activa el contador de notificaciones.\n• Prueba la captura con tres dedos y los accesos con botones. En dispositivos compatibles, asigna una acción al doble toque trasero.\n• NFC pide confirmación antes de abrir enlaces web incluso si la etiqueta indica una app. También respeta las apps que bloqueaste para el inicio por NFC.</string>
     <string name="v134_today">ValkyOS 1.2 · Actualizaciones OTA</string>
     <string name="v134_notes">• Busca y descarga actualizaciones de ValkyOS desde el teléfono. La instalación local sigue disponible.\n• Las vistas previas de encendido y apagado se reproducen al elegir un efecto en Valky Atelier.</string>
     <string name="v133_today">ValkyOS 1.2 · En esta actualización</string>
