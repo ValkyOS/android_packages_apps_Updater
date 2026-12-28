@@ -5,6 +5,8 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v137_today">ValkyOS 1.2 · Privacy and XML security</string>
+    <string name="v137_notes">• Updated Expat to 2.11.0 to limit excessive memory use when parsing XML and improve validation of UTF-16 text and custom encodings.\n• In Security and privacy → Privacy controls, choose separate idle times for camera and microphone access. Both default to Never.</string>
     <string name="v136_today">ValkyOS 1.2 · Atelier and security</string>
     <string name="v136_notes">• System colors with live previews and four intensities.\n• Save, share and restore visual profiles.\n• New clock sizes, alignment and date placement on compatible faces. Match the clock to your wallpaper.\n• Separate charging sound and vibration, fingerprint unlock feedback and touch intensity.\n• The APV decoder checks frame dimensions to prevent out-of-bounds reads (CVE-2026-59034).\n• The fix for fragmented MP4 videos is now complete. Samples that exactly fill the available buffer are accepted (CVE-2026-58860).\n• MediaProvider checks folder names on disk before renaming folders or sending them to the trash.\n• Moving a folder also checks files that have not been indexed yet.\n• MediaStore checks who can move a folder even if its record is outdated.\n• The firewall indicator refreshes when connectivity is lost or the foreground app changes.</string>
     <string name="v135_today">ValkyOS 1.2 · Valky Atelier and gestures</string>
