@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v140_today">ValkyOS 1.2 · Seguridad de Wi-Fi e IPsec</string>
+    <string name="v140_notes">• Wi-Fi · Al conectarse a una red, el sistema limita a 32 bytes tanto el nombre de red que copia como la longitud que guarda. Así evita daños en la memoria al procesar nombres demasiado largos (CVE-2025-39849).\n• IPsec · Corregimos un fallo que podía hacer que el sistema accediera a memoria ya liberada si se eliminaba una interfaz de red mientras se preparaba una conexión protegida (CVE-2026-98364).</string>
     <string name="v139_today">ValkyOS 1.2 · Seguridad y estabilidad</string>
     <string name="v139_notes">• Bluetooth · Corregimos un fallo que podía provocar un cierre del sistema al desconectar dispositivos (CVE-2026-97975).\n• Ajustes · Excluimos del autocompletado la pantalla donde confirmás el PIN o la contraseña del perfil de trabajo.\n• Motorola Edge 50 Pro (eqe) · Si falla el registro del controlador térmico de la CPU, se retiran los límites de frecuencia aplicados durante ese intento y se liberan los recursos reservados.</string>
     <string name="v138_today">ValkyOS 1.2 · Privacidad de NFC y Bluetooth</string>

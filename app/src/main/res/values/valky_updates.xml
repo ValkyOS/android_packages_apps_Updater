@@ -5,6 +5,8 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v140_today">ValkyOS 1.2 · Wi-Fi and IPsec security</string>
+    <string name="v140_notes">• Wi-Fi · When connecting to a network, the system limits both the network name it copies and the length it records to 32 bytes. This prevents memory corruption when processing oversized network names (CVE-2025-39849).\n• IPsec · Fixed a bug that could cause the system to access freed memory if a network interface was removed while the system was setting up a protected connection (CVE-2026-98364).</string>
     <string name="v139_today">ValkyOS 1.2 · Security and stability</string>
     <string name="v139_notes">• Bluetooth · Fixed a kernel crash that could occur when disconnecting devices (CVE-2026-97975).\n• Settings · Excluded the work profile PIN and password confirmation screen from autofill.\n• Motorola Edge 50 Pro (eqe) · If CPU cooling device registration fails, the system removes the frequency limits it applied during that attempt and releases the allocated resources.</string>
     <string name="v138_today">ValkyOS 1.2 · NFC and Bluetooth privacy</string>
