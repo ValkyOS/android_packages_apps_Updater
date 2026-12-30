@@ -5,6 +5,8 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v142_today">ValkyOS 1.2 · Firewall, privacy and storage</string>
+    <string name="v142_notes">• Firewall · Uninstalling an app now clears its network restrictions so another app does not inherit them.\n• Firewall · If a rule update fails, the system retries it and only confirms the change after it succeeds.\n• Privacy · Switching servers or disabling connectivity checks cancels previous checks without requiring you to reconnect to the network.\n• Storage · On the Motorola Edge 50 Pro (eqe), the kernel restricts which FUSE connections can use backing files through FUSE-BPF.</string>
     <string name="v141_today">ValkyOS 1.2 · Files and Health Connect</string>
     <string name="v141_notes">• Files · Improved protection for home screen shortcuts to documents. Fixed a crash that could occur when switching storage locations before the sidebar finished loading.\n• Health Connect · Fixed a crash that could occur when switching users if the task queue was cleared while a worker was waiting to run.</string>
     <string name="v140_today">ValkyOS 1.2 · Wi-Fi and IPsec security</string>
