@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v143_today">ValkyOS 1.2 · Firewall y conexión compartida</string>
+    <string name="v143_notes">• Firewall · Cada cambio de acceso a la red se comunica una sola vez.\n• Reglas de red · El sistema evita volver a aplicar reglas idénticas y reintenta las operaciones que fallan.\n• Punto de acceso · Al cambiar el uso compartido de la VPN o el bloqueo de conexiones sin VPN, el sistema vuelve a elegir la conexión de salida aunque la red siga siendo la misma.</string>
     <string name="v142_today">ValkyOS 1.2 · Firewall, privacidad y almacenamiento</string>
     <string name="v142_notes">• Firewall · Al desinstalar una aplicación, se eliminan sus restricciones de red para que otra aplicación no las herede.\n• Firewall · Si falla la aplicación de las reglas, el sistema vuelve a intentarlo antes de dar el cambio por confirmado.\n• Privacidad · Al cambiar de servidor o desactivar las comprobaciones de conexión, se cancelan las comprobaciones anteriores sin tener que reconectar la red.\n• Almacenamiento · En el Motorola Edge 50 Pro (eqe), el kernel restringe qué conexiones FUSE pueden usar archivos de respaldo mediante FUSE-BPF.</string>
     <string name="v141_today">ValkyOS 1.2 · Archivos y Health Connect</string>
