@@ -5,6 +5,8 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v139_today">ValkyOS 1.2 · Security and stability</string>
+    <string name="v139_notes">• Bluetooth · Fixed a kernel crash that could occur when disconnecting devices (CVE-2026-97975).\n• Settings · Excluded the work profile PIN and password confirmation screen from autofill.\n• Motorola Edge 50 Pro (eqe) · If CPU cooling device registration fails, the system removes the frequency limits it applied during that attempt and releases the allocated resources.</string>
     <string name="v138_today">ValkyOS 1.2 · NFC and Bluetooth privacy</string>
     <string name="v138_notes">• NFC follows the active user’s lock state, even when switching users quickly.\n• NFC notifications and app names appear in the appropriate profile.\n• NFC resumes scanning for tags after you unlock your phone.\n• NFC can turn off automatically when no tags or readers are connected.\n• Bluetooth can turn off after the last device disconnects. Using it again restarts the full timer.\n• Both timers default to Never. You can change them in the settings for each connection.</string>
     <string name="v137_today">ValkyOS 1.2 · Privacy and XML security</string>
