@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v141_today">ValkyOS 1.2 · Archivos y Health Connect</string>
+    <string name="v141_notes">• Archivos · Reforzamos la protección de los accesos directos a documentos en la pantalla de inicio. Corregimos también un cierre que podía ocurrir al cambiar de almacenamiento antes de que se cargara el panel lateral.\n• Health Connect · Corregimos un fallo que podía ocurrir al cambiar de usuario si quedaban tareas pendientes de ejecución y se vaciaba la cola.</string>
     <string name="v140_today">ValkyOS 1.2 · Seguridad de Wi-Fi e IPsec</string>
     <string name="v140_notes">• Wi-Fi · Al conectarse a una red, el sistema limita a 32 bytes tanto el nombre de red que copia como la longitud que guarda. Así evita daños en la memoria al procesar nombres demasiado largos (CVE-2025-39849).\n• IPsec · Corregimos un fallo que podía hacer que el sistema accediera a memoria ya liberada si se eliminaba una interfaz de red mientras se preparaba una conexión protegida (CVE-2026-98364).</string>
     <string name="v139_today">ValkyOS 1.2 · Seguridad y estabilidad</string>
