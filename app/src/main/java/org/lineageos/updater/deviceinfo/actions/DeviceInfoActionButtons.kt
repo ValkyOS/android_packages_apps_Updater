@@ -48,6 +48,7 @@ fun DeviceInfoActionButtons(modifier: Modifier = Modifier) {
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState())) {
                     for ((heading, notes) in listOf(
+                        R.string.v144_today to R.string.v144_notes,
                         R.string.v143_today to R.string.v143_notes,
                         R.string.v142_today to R.string.v142_notes,
                         R.string.v141_today to R.string.v141_notes,

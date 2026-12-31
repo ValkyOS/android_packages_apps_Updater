@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v144_today">ValkyOS 1.2 · Papelera y permisos de almacenamiento</string>
+    <string name="v144_notes">• Papelera · Si falla el traslado o la restauración de una carpeta, el sistema deja intacto el contenido del destino.\n• Carpetas · Al renombrar una carpeta, el sistema distingue nombres parecidos y comprueba los permisos de los archivos aún sin indexar.\n• Storage Scopes · Al quitarle a una app el acceso a una carpeta, las nuevas consultas usan los permisos actualizados aunque la cámara siga activa.</string>
     <string name="v143_today">ValkyOS 1.2 · Firewall y conexión compartida</string>
     <string name="v143_notes">• Firewall · Cada cambio de acceso a la red se comunica una sola vez.\n• Reglas de red · El sistema evita volver a aplicar reglas idénticas y reintenta las operaciones que fallan.\n• Punto de acceso · Al cambiar el uso compartido de la VPN o el bloqueo de conexiones sin VPN, el sistema vuelve a elegir la conexión de salida aunque la red siga siendo la misma.</string>
     <string name="v142_today">ValkyOS 1.2 · Firewall, privacidad y almacenamiento</string>
