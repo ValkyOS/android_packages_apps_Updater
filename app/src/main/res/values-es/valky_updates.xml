@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v145_today">ValkyOS 1.2 · Rendimiento y accesos directos</string>
+    <string name="v145_notes">• Estadísticas de uso · El sistema elimina registros en bloque para agilizar la limpieza de historiales grandes.\n• Accesos directos · El sistema comprueba el tamaño de todos los campos que conserva al guardar un acceso directo.\n• Accesos web · Se corrige un fallo que podía hacer desaparecer accesos directos al reiniciar si el navegador guardaba un icono grande.</string>
     <string name="v144_today">ValkyOS 1.2 · Papelera y permisos de almacenamiento</string>
     <string name="v144_notes">• Papelera · Si falla el traslado o la restauración de una carpeta, el sistema deja intacto el contenido del destino.\n• Carpetas · Al renombrar una carpeta, el sistema distingue nombres parecidos y comprueba los permisos de los archivos aún sin indexar.\n• Storage Scopes · Al quitarle a una app el acceso a una carpeta, las nuevas consultas usan los permisos actualizados aunque la cámara siga activa.</string>
     <string name="v143_today">ValkyOS 1.2 · Firewall y conexión compartida</string>

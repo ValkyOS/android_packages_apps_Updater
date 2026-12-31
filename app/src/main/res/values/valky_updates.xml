@@ -5,6 +5,8 @@
     <string name="v131_date">Build date</string>
     <string name="v131_patch">Security patch</string>
     <string name="v131_local">Online checks have not been configured yet. If you already have the ValkyOS file, choose Install local update.</string>
+    <string name="v145_today">ValkyOS 1.2 · Performance and shortcuts</string>
+    <string name="v145_notes">• Usage statistics · The system removes records in batches to speed up cleanup of long usage histories.\n• App shortcuts · The system checks the size of all fields it keeps when saving a shortcut.\n• Web shortcuts · Fixed an issue that could make shortcuts disappear after a restart when the browser saved a large icon.</string>
     <string name="v144_today">ValkyOS 1.2 · Trash and storage permissions</string>
     <string name="v144_notes">• Trash · If moving a folder to the trash or restoring it fails, the system leaves the contents of the destination untouched.\n• Folders · When you rename a folder, the system distinguishes between similar folder names and checks permissions for files it has not indexed yet.\n• Storage Scopes · When you revoke folder access for an app, new queries use the updated permissions even while the camera is active.</string>
     <string name="v143_today">ValkyOS 1.2 · Firewall and tethering</string>
