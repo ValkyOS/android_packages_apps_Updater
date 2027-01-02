@@ -5,6 +5,8 @@
     <string name="v131_date">Fecha de compilación</string>
     <string name="v131_patch">Parche de seguridad</string>
     <string name="v131_local">La búsqueda en línea aún no está configurada. Si ya tienes el archivo de ValkyOS, elige «Instalar actualización local».</string>
+    <string name="v147_today">ValkyOS 1.2 · Control de congestión TCP</string>
+    <string name="v147_notes">• En dispositivos compatibles, el administrador principal puede elegir CUBIC (predeterminado) o BBR en Opciones para desarrolladores › Redes. La elección se aplica a las nuevas conexiones TCP de todos los usuarios y se conserva al reiniciar. Al desactivar las opciones para desarrolladores se restaura CUBIC.</string>
     <string name="v145_today">ValkyOS 1.2 · Rendimiento y accesos directos</string>
     <string name="v145_notes">• Estadísticas de uso · El sistema elimina registros en bloque para agilizar la limpieza de historiales grandes.\n• Accesos directos · El sistema comprueba el tamaño de todos los campos que conserva al guardar un acceso directo.\n• Accesos web · Se corrige un fallo que podía hacer desaparecer accesos directos al reiniciar si el navegador guardaba un icono grande.</string>
     <string name="v144_today">ValkyOS 1.2 · Papelera y permisos de almacenamiento</string>
